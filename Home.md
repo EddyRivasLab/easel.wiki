@@ -23,8 +23,14 @@ Generally, for any changes you make to our code, you will make on a
 ```
 
 Now you work, for however long it takes. You can make commits on your
-`myfeature` branch locally, and/or you can push your branch up to the
-origin and commit there too, as you see fit.
+`myfeature` branch locally. 
+
+If you want to push your feature branch up to github (origin) -- maybe you
+want to be able to clone it for testing on a bunch of different platforms:
+
+```bash
+   $ git push -u origin myfeature
+```
 
 When you're done, and you've tested your new feature, you merge it to
 `develop` (using `--no-ff`, which makes sure a clean new commit object
