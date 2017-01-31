@@ -23,10 +23,10 @@ Generally, for any changes you make to our code, you will make on a
 ```
 
 Now you work, for however long it takes. You can make commits on your
-`myfeature` branch locally. 
-
-If you want to push your feature branch up to github (origin) -- maybe you
-want to be able to clone it for testing on a bunch of different platforms:
+`myfeature` branch locally. Working with a local branch on your own 
+machine will often be sufficient. But if you want to push your feature branch up to github (origin) -- maybe you
+want to be able to clone it for testing on a bunch of different platforms -- you can
+do that:
 
 ```bash
    $ git push -u origin myfeature
